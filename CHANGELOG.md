@@ -1,5 +1,34 @@
 # Changelog
 
+## [0.0.32](https://github.com/T2PeNBiX99wcoxKv3A4g/Translation-Generator/compare/v0.0.31..v0.0.32) - 2026-12-14
+
+### ⚙️ Miscellaneous Tasks
+
+- *(dependabot)* Align the auto-merge caller with the shared definition - ([494cdd8](https://github.com/T2PeNBiX99wcoxKv3A4g/Translation-Generator/commit/494cdd8a155091b09d2486d28f4445e555592cc9))
+- Inherit secrets in reusable workflow calls - ([3abdbeb](https://github.com/T2PeNBiX99wcoxKv3A4g/Translation-Generator/commit/3abdbeb7e229a91ef0922aa292e5a8e6b12a83c6))
+
+### Action
+
+- Update version in `gradle.properties` and update `CHANGELOG.md` - ([e1b851b](https://github.com/T2PeNBiX99wcoxKv3A4g/Translation-Generator/commit/e1b851bf692a3ccc697e5b713d87da2d062e0856))
+
+### Build
+
+- *(deps)* Bump gradle-wrapper from 9.9.3 to 9.9.4 - ([cc983e0](https://github.com/T2PeNBiX99wcoxKv3A4g/Translation-Generator/commit/cc983e0a546191319c98c65d18476670570edfe9))
+- *(deps)* Bump kotlin from 2.4.21 to 2.5.0 - ([97811a5](https://github.com/T2PeNBiX99wcoxKv3A4g/Translation-Generator/commit/97811a505acc3f0e2edb1b48b9508004705c7116))
+- *(deps)* Bump gradle-wrapper from 9.9.2 to 9.9.3 - ([b876754](https://github.com/T2PeNBiX99wcoxKv3A4g/Translation-Generator/commit/b87675440dabb4dd85bfe3db743b412f2d88ff40))
+- *(deps)* Bump gradle-wrapper from 9.9.1 to 9.9.2 - ([fc267ea](https://github.com/T2PeNBiX99wcoxKv3A4g/Translation-Generator/commit/fc267eac2d7409fc29739ee3b5a262873dd107f6))
+- *(deps)* Bump gradle-wrapper from 9.9.0 to 9.9.1 - ([455f922](https://github.com/T2PeNBiX99wcoxKv3A4g/Translation-Generator/commit/455f9221e5e7c6f49c2483cfaec811dcacaec2e7))
+- *(deps)* Bump gradle-wrapper from 9.8.2 to 9.9.0 - ([80f8cff](https://github.com/T2PeNBiX99wcoxKv3A4g/Translation-Generator/commit/80f8cffe673c7bb591d346d33ab0ee6eb8adc0c9))
+- *(deps)* Bump gradle-wrapper from 9.8.1 to 9.8.2 - ([a87da1a](https://github.com/T2PeNBiX99wcoxKv3A4g/Translation-Generator/commit/a87da1af3e9de2675629580f6d89f59e4380564e))
+- *(deps)* Bump kotlin from 2.4.20 to 2.4.21 - ([f1d4c67](https://github.com/T2PeNBiX99wcoxKv3A4g/Translation-Generator/commit/f1d4c675a9bb68519d2df96ba01f40824bfa0b58))
+- *(deps)* Bump gradle-wrapper from 9.8.0 to 9.8.1 - ([d883c25](https://github.com/T2PeNBiX99wcoxKv3A4g/Translation-Generator/commit/d883c25f0a6bc0219428f1340127c45ca69dc199))
+- *(deps)* Bump gradle-wrapper from 9.7.1 to 9.8.0 - ([5da0057](https://github.com/T2PeNBiX99wcoxKv3A4g/Translation-Generator/commit/5da0057d066fe2d3666554c84c4845792b74d48a))
+
+## New Contributors ❤️
+
+* @opencode-agent[bot] made their first contribution
+* @dependabot[bot] made their first contribution
+
 ## [0.0.31](https://github.com/T2PeNBiX99wcoxKv3A4g/Translation-Generator/compare/v0.0.30..v0.0.31) - 2026-09-16
 
 ### ⚙️ Miscellaneous Tasks

@@ -1,0 +1,82 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.ykysnk",
+    "module": "translation-generator",
+    "version": "0.0.32",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "translation-generator-0.0.32.jar",
+          "url": "translation-generator-0.0.32.jar",
+          "size": 19856,
+          "sha512": "84bcdec709dbe0f28aaf484869a51ca034d6c4f8d91f7f7a46634412238bf1b0f9267bd5c4b56a3530fa36470a71305b5691428615f89f397fa23302512acd29",
+          "sha256": "785de15eea9a6fe0adb52e4b35cd2728cb921f769a454ff739503a21c970f899",
+          "sha1": "3d3dc2375585d9dc5066123c5e148abe033606dc",
+          "md5": "b169c3bc54d2fa0ba720c7e81e76d2a3"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "translation-generator-0.0.32.jar",
+          "url": "translation-generator-0.0.32.jar",
+          "size": 19856,
+          "sha512": "84bcdec709dbe0f28aaf484869a51ca034d6c4f8d91f7f7a46634412238bf1b0f9267bd5c4b56a3530fa36470a71305b5691428615f89f397fa23302512acd29",
+          "sha256": "785de15eea9a6fe0adb52e4b35cd2728cb921f769a454ff739503a21c970f899",
+          "sha1": "3d3dc2375585d9dc5066123c5e148abe033606dc",
+          "md5": "b169c3bc54d2fa0ba720c7e81e76d2a3"
+        }
+      ]
+    }
+  ]
+}
